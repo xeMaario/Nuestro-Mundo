@@ -1,0 +1,590 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nuestro mundo | Tres meses</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="eyebrow">4 de diciembre · 2026</p>
+
+      <h1>Nuestro mundo</h1>
+
+      <p class="hero-text">
+        Tres meses de una historia que todavía tiene mucho por contar.
+      </p>
+
+      <a href="#recuerdos" class="main-button">
+        Entrar a nuestro mundo
+      </a>
+    </div>
+  </header>
+
+  <nav class="navigation">
+    <a href="#inicio">Inicio</a>
+    <a href="#recuerdos">Recuerdos</a>
+    <a href="#cancion">Nuestra canción</a>
+    <a href="#quiz">Preguntas</a>
+  </nav>
+
+  <main>
+
+    <!-- RECUERDOS -->
+
+    <section class="section" id="recuerdos">
+
+      <p class="eyebrow">Fragmentos de nosotros</p>
+
+      <h2>Nuestros recuerdos</h2>
+
+      <p class="section-description">
+        Hay momentos que parecen pequeños cuando suceden,
+        pero con el tiempo se convierten en una parte importante de nuestra historia.
+      </p>
+
+      <div class="gallery">
+
+        <figure class="photo-card">
+          <img src="assets/imagenes/recuerdo1.jpg" alt="Nuestro recuerdo">
+          <figcaption>El inicio de todo</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/imagenes/recuerdo2.jpg" alt="Un momento especial">
+          <figcaption>Nuestra primera foto.</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="assets/imagenes/recuerdo3.jpg" alt="Otro recuerdo juntos">
+          <figcaption>Domingo de novioosss.</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+
+    <!-- PRIMERA CARTA -->
+
+    <section class="letter-section">
+
+      <div class="letter">
+
+        <p class="eyebrow">Para ti</p>
+
+        <h2>Entre tantas casualidades...</h2>
+
+        <p>
+          A veces pienso en todas las cosas que tuvieron que pasar
+          para que termináramos coincidiendo. Entre tantas personas,
+          tantos días y tantos caminos, apareciste tú.
+        </p>
+
+        <p>
+          Y aunque no sabía todo lo que vendría después,
+          me alegra que nuestra historia haya comenzado.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- SPOTIFY -->
+
+    <section class="section music-section" id="cancion">
+
+      <p class="eyebrow">Una canción para ti</p>
+
+      <h2>La Pelotona</h2>
+
+      <p class="section-description">
+        Cartel de Santa
+      </p>
+
+      <div class="spotify-container">
+
+        <iframe
+          src="https://open.spotify.com/embed/track/3msi3GShzgiIAuCrbx2XNj?utm_source=generator"
+          width="100%"
+          height="152"
+          frameborder="0"
+          allowfullscreen
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+
+      </div>
+
+      <p class="small-note">
+        Porque también hay canciones que terminan formando parte de nuestros recuerdos.
+      </p>
+
+    </section>
+
+
+    <!-- QUIZ -->
+
+    <section class="section quiz-section" id="quiz">
+
+      <p class="eyebrow">Un pequeño juego</p>
+
+      <h2>¿Cuánto recuerdas de nosotros?</h2>
+
+      <p class="section-description">
+        No es un examen. No tienes que demostrarme nada.
+        Solamente quiero compartir contigo algunas preguntas
+        y conocer lo que pasa por tu cabeza.
+      </p>
+
+
+      <form id="quizForm">
+
+        <!-- PREGUNTA 1 -->
+
+        <div class="question-card">
+
+          <span class="question-number">01</span>
+
+          <h3>¿Contra qué equipo en el mixto me iba a pelear?</h3>
+
+          <label class="option">
+            <input type="radio" name="pregunta1" value="PSV" required>
+            <span>PSV</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta1" value="Bayern Múnich">
+            <span>Bayern Múnich</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta1" value="Borussia Dortmund">
+            <span>Borussia Dortmund</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta1" value="Ajax">
+            <span>Ajax</span>
+          </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 2 -->
+
+        <div class="question-card">
+
+          <span class="question-number">02</span>
+
+          <h3>
+            Si tuvieras que regalarme algo hoy de lo que me guste mucho,
+            ¿qué me darías?
+          </h3>
+
+          <label class="option">
+            <input type="radio" name="pregunta2" value="Una camiseta" required>
+            <span>Una camiseta</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta2" value="Un balón">
+            <span>Un balón</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta2" value="Messi chiquito">
+            <span>Messi chiquito</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta2" value="Unas botas">
+            <span>Unas botas</span>
+          </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 3 -->
+
+        <div class="question-card">
+
+          <span class="question-number">03</span>
+
+          <h3>¿Cuál es mi idea del amor?</h3>
+
+          <label class="option">
+            <input type="radio" name="pregunta3" value="1 Corintios 13:4-7" required>
+            <span>1 Corintios 13:4-7</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta3" value="Nunca tener diferencias">
+            <span>Amar significa nunca tener diferencias.</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta3" value="Estar juntos solo cuando todo va bien">
+            <span>Estar juntos solamente cuando todo va bien.</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta3" value="Grandes demostraciones materiales">
+            <span>Grandes demostraciones materiales.</span>
+          </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 4 -->
+
+        <div class="question-card">
+
+          <span class="question-number">04</span>
+
+          <h3>¿A qué país quiero viajar?</h3>
+
+          <label class="option">
+            <input type="radio" name="pregunta4" value="Francia" required>
+            <span>Francia</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta4" value="Italia">
+            <span>Italia</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta4" value="España">
+            <span>España</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta4" value="Argentina">
+            <span>Argentina</span>
+          </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 5 -->
+
+        <div class="question-card">
+
+          <span class="question-number">05</span>
+
+          <h3>¿En qué mes comenzamos oficialmente nuestra relación?</h3>
+
+          <label class="option">
+            <input type="radio" name="pregunta5" value="Agosto" required>
+            <span>Agosto</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta5" value="Septiembre">
+            <span>Septiembre</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta5" value="Octubre">
+            <span>Octubre</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta5" value="Noviembre">
+            <span>Noviembre</span>
+          </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 6 -->
+
+        <div class="question-card">
+
+          <span class="question-number">06</span>
+
+          <h3>¿Qué película tiene un significado especial para mí?</h3>
+
+          <label class="option">
+            <input type="radio" name="pregunta6" value="Coraline" required>
+            <span>Coraline</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta6" value="El cadáver de la novia">
+            <span>El cadáver de la novia</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta6" value="Frankenweenie">
+            <span>Frankenweenie</span>
+          </label>
+
+          <label class="option">
+            <input type="radio" name="pregunta6" value="El extraño mundo de Jack">
+            <span>El extraño mundo de Jack</span>
+          </label>
+
+        </div>
+
+
+        <!-- PREGUNTAS ABIERTAS -->
+
+        <div class="question-card open-question">
+
+          <span class="question-number">07</span>
+
+          <h3>¿Qué hago cuando me frustro?</h3>
+
+          <p class="question-hint">
+            Quiero saber cómo me ves en esos momentos.
+          </p>
+
+          <textarea
+            name="pregunta7"
+            placeholder="Escribe todo lo que quieras..."
+            required>
+          </textarea>
+
+        </div>
+
+
+        <div class="question-card open-question">
+
+          <span class="question-number">08</span>
+
+          <h3>¿Por qué me amas?</h3>
+
+          <p class="question-hint">
+            No hay una respuesta correcta. Quiero conocer la tuya.
+          </p>
+
+          <textarea
+            name="pregunta8"
+            placeholder="Puedes tomarte todo el espacio que necesites..."
+            required>
+          </textarea>
+
+        </div>
+
+
+        <div class="question-card open-question">
+
+          <span class="question-number">09</span>
+
+          <h3>¿Qué esperas de mí?</h3>
+
+          <p class="question-hint">
+            Quiero conocer tus deseos, tus pensamientos y lo que esperas de nuestra historia.
+          </p>
+
+          <textarea
+            name="pregunta9"
+            placeholder="Quiero leerte..."
+            required>
+          </textarea>
+
+        </div>
+
+
+        <button type="submit" class="submit-button">
+          Terminar y descubrir mi mensaje
+        </button>
+
+      </form>
+
+    </section>
+
+
+    <!-- CARTA DE LOS TRES MESES -->
+
+    <section class="anniversary-section" id="anniversaryMessage" hidden>
+
+      <div class="anniversary-content">
+
+        <p class="eyebrow">4 de diciembre de 2026</p>
+
+        <h2 class="anniversary-title">
+          Tres meses contigo
+        </h2>
+
+        <div class="ornament">✦ ❦ ✦</div>
+
+        <p class="anniversary-subtitle">
+          Para mi chinita, para Victoria.
+        </p>
+
+
+        <div class="anniversary-letter">
+
+          <p>
+            No quería que terminara este día sin dejarte algo que
+            pudieras leer y que te recordara lo mucho que significan
+            estos tres meses para mí.
+          </p>
+
+          <p>
+            Tres meses. Puede parecer poco cuando lo comparas con
+            todo el tiempo que todavía nos queda por vivir, pero para mí
+            han sido suficientes para guardar un montón de recuerdos,
+            descubrir cosas de ti y entender que querer a alguien
+            también significa aprender a conocerlo de verdad.
+          </p>
+
+          <p>
+            Me gusta que seas tú. Me gusta esa parte de ti que a veces
+            es reservada, que no siempre encuentra las palabras para
+            expresar lo que siente y que quizá no demuestra las cosas
+            de la misma manera que yo. Sé que no siempre te resulta
+            sencillo abrirte, y no quiero que sientas que tienes que
+            convertirte en alguien diferente para quererme.
+          </p>
+
+          <p>
+            Me gusta recordar nuestras cosas del fútbol. Aquellos
+            partidos, las jugadas, las veces que coincidimos en la cancha
+            y que terminamos compartiendo algo que también nos gusta.
+            Recuerdo cuando recibiste aquella asistencia en el mixto,
+            cuando me dijiste lo que pensabas de mi segundo gol y
+            cuando, incluso después de un partido complicado,
+            encontraste algo bonito que decirme sobre mi esfuerzo.
+            Quizá para ti fueron comentarios sencillos, pero yo los
+            guardé porque vinieron de ti.
+          </p>
+
+          <p>
+            También recuerdo aquella vez que me dijiste que siempre
+            habías querido un novio que jugara bien y que jugara contigo.
+            No sé si dimensionas lo bonito que fue para mí escuchar eso,
+            porque compartir algo que me apasiona contigo hace que
+            tenga un significado diferente.
+          </p>
+
+          <p>
+            Y sí, también hemos tenido días difíciles. No quiero escribirte
+            una historia en la que todo haya sido perfecto, porque no sería
+            nuestra historia. Hemos tenido malentendidos, momentos en los
+            que no supimos cómo decir lo que sentíamos, dudas y situaciones
+            que nos hicieron sentir mal.
+          </p>
+
+          <p>
+            Ha habido ocasiones en las que me he sentido cansado,
+            en las que he querido sentir más iniciativa de tu parte
+            o simplemente saber con mayor claridad qué pasa por tu mente.
+            A veces he tenido miedo de estar queriendo de una manera
+            que no siempre sabemos compartir. Y sé que quizá tú también
+            has tenido tus propios momentos de inseguridad, de sentir
+            que no eres suficiente o que no sabes cómo demostrarme
+            lo que llevas dentro.
+          </p>
+
+          <p>
+            No te digo esto para reclamarte nada ni para hacerte sentir
+            culpable. Te lo digo porque quiero que sepas que no considero
+            que nuestra relación tenga que ser perfecta para que sea
+            importante. Prefiero que podamos reconocer cuando algo nos
+            duele, hablarlo y aprender, en lugar de fingir que nunca pasa nada.
+          </p>
+
+          <p>
+            Yo tampoco soy perfecto. Puedo pensar demasiado las cosas,
+            puedo frustrarme, puedo no encontrar siempre la manera correcta
+            de expresarme y también puedo equivocarme. Pero quiero aprender
+            a quererte mejor, sin dejar de ser yo y sin que ninguno de los
+            dos tenga que cargar solo con el esfuerzo de mantener esto.
+          </p>
+
+          <p>
+            Quiero que podamos tener confianza, que podamos decirnos
+            cuando algo nos incomoda, que no tengamos que adivinar lo
+            que siente el otro. Quiero que podamos reírnos, jugar fútbol,
+            apoyarnos en nuestros proyectos, celebrar nuestros logros
+            y acompañarnos cuando las cosas no salgan como esperábamos.
+          </p>
+
+          <p>
+            Me gusta que seas parte de mis días. Me gusta pensar en
+            las pequeñas cosas que todavía nos faltan: más partidos,
+            más fotografías, más conversaciones, más recuerdos y
+            lugares que todavía no conocemos juntos.
+          </p>
+
+          <p>
+            No sé exactamente cómo será todo lo que viene después,
+            pero sí sé que hoy, 4 de diciembre, estoy agradecido por
+            estos tres meses contigo. No porque hayan sido perfectos,
+            sino porque han sido nuestros.
+          </p>
+
+          <p>
+            Gracias por los momentos bonitos, por tus palabras,
+            por las veces que me has hecho sentir querido y por
+            permitirme conocer partes de ti que quizá no muestras
+            con cualquiera.
+          </p>
+
+          <p>
+            Espero que nunca sientas que tienes que ganarte mi cariño
+            siendo perfecta. Quiero conocerte también en tus días
+            complicados, así como quiero que tú puedas conocerme
+            en los míos. Y espero que los dos podamos seguir
+            eligiendo esta historia desde el cariño, la sinceridad
+            y las ganas de construir algo que nos haga bien.
+          </p>
+
+          <p class="final-message">
+            Feliz tercer mes, chinita.
+          </p>
+
+          <p class="final-message">
+            Te amito muchísimo, Victoria.
+          </p>
+
+          <p class="closing">
+            Y si algo deseo para nosotros, es que cuando miremos
+            atrás dentro de mucho tiempo, podamos sonreír al recordar
+            que todo esto comenzó con estos tres meses.
+          </p>
+
+          <p class="signature">
+            Con cariño, de mí para ti.
+          </p>
+
+        </div>
+
+        <div class="final-ornament">✦</div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    <p>Una historia, dos personas y muchos recuerdos por escribir.</p>
+    <p class="footer-symbol">✦</p>
+    <p>4 · 12 · 2026</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+
